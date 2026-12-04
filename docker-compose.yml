@@ -1,0 +1,13 @@
+# Chạy: docker compose up --build   →   http://localhost:8080
+services:
+  mechdraw:
+    build: .
+    image: mechdraw:latest
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    read_only: true            # nginx-unprivileged chỉ cần ghi vào các thư mục tạm dưới đây
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true

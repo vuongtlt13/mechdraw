@@ -1,0 +1,17 @@
+node_modules
+dist
+.git
+.claude
+.vitest
+.DS_Store
+*.local
+.env*
+
+# File mẫu và JSON nhận diện: không cần cho build, và chứa ảnh nhúng.
+mechdraw-project*.json
+*.jpg
+*.jpeg
+*.png
+server
+Dockerfile
+.dockerignore
